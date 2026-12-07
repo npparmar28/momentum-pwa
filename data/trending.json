@@ -1,5 +1,2007 @@
 {
-  "generated_at": "2026-12-04T04:45:39.942308",
-  "error": "No NSE pre-open data",
-  "trends": []
+  "generated_at_utc": "2026-12-07T14:08:45.304504",
+  "generated_at_ist": "2026-12-07T19:40:56.688938",
+  "google_trends": [],
+  "results": [
+    {
+      "Symbol": "RRECL",
+      "PrevClose": 106.53,
+      "OpenPrice": 125.0,
+      "%ChangePreOpen": 17.34,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "PANCHMAHQ",
+      "PrevClose": 250.95,
+      "OpenPrice": 293.0,
+      "%ChangePreOpen": 16.76,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GLOBALE",
+      "PrevClose": 10.32,
+      "OpenPrice": 11.94,
+      "%ChangePreOpen": 15.7,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "POLYSPIN",
+      "PrevClose": 30.69,
+      "OpenPrice": 35.5,
+      "%ChangePreOpen": 15.67,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ORCHASP",
+      "PrevClose": 1.34,
+      "OpenPrice": 1.52,
+      "%ChangePreOpen": 13.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HALDER",
+      "PrevClose": 360.0,
+      "OpenPrice": 392.4,
+      "%ChangePreOpen": 9.0,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BTTL",
+      "PrevClose": 34.03,
+      "OpenPrice": 36.8,
+      "%ChangePreOpen": 8.14,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "OSWALPUMPS",
+      "PrevClose": 219.22,
+      "OpenPrice": 235.0,
+      "%ChangePreOpen": 7.2,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MAHAPEXLTD",
+      "PrevClose": 46.65,
+      "OpenPrice": 49.9,
+      "%ChangePreOpen": 6.97,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TRU",
+      "PrevClose": 5.49,
+      "OpenPrice": 5.87,
+      "%ChangePreOpen": 6.92,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ORICONENT",
+      "PrevClose": 56.03,
+      "OpenPrice": 59.9,
+      "%ChangePreOpen": 6.91,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VAISHALI",
+      "PrevClose": 7.3,
+      "OpenPrice": 7.8,
+      "%ChangePreOpen": 6.85,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AMBICAAGAR",
+      "PrevClose": 22.04,
+      "OpenPrice": 23.45,
+      "%ChangePreOpen": 6.4,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "DIGIKORE",
+      "PrevClose": 33.3,
+      "OpenPrice": 35.4,
+      "%ChangePreOpen": 6.31,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVER001",
+      "PrevClose": 15.17,
+      "OpenPrice": 16.07,
+      "%ChangePreOpen": 5.93,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVER360",
+      "PrevClose": 146.98,
+      "OpenPrice": 155.67,
+      "%ChangePreOpen": 5.91,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "REGAAL",
+      "PrevClose": 94.99,
+      "OpenPrice": 100.5,
+      "%ChangePreOpen": 5.8,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "PIONEEREMB",
+      "PrevClose": 17.98,
+      "OpenPrice": 18.99,
+      "%ChangePreOpen": 5.62,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SANWARIA",
+      "PrevClose": 0.19,
+      "OpenPrice": 0.2,
+      "%ChangePreOpen": 5.26,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "COCKERILL",
+      "PrevClose": 7375.0,
+      "OpenPrice": 7761.0,
+      "%ChangePreOpen": 5.23,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOACARBON",
+      "PrevClose": 360.35,
+      "OpenPrice": 378.9,
+      "%ChangePreOpen": 5.15,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VINYLINDIA",
+      "PrevClose": 237.79,
+      "OpenPrice": 250.0,
+      "%ChangePreOpen": 5.13,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VGL",
+      "PrevClose": 21.83,
+      "OpenPrice": 22.95,
+      "%ChangePreOpen": 5.13,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GTECJAINX",
+      "PrevClose": 33.01,
+      "OpenPrice": 34.66,
+      "%ChangePreOpen": 5.0,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TOKYOPLAST",
+      "PrevClose": 101.69,
+      "OpenPrice": 106.77,
+      "%ChangePreOpen": 5.0,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "EMUDHRA",
+      "PrevClose": 442.65,
+      "OpenPrice": 464.75,
+      "%ChangePreOpen": 4.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "KKJEWELS",
+      "PrevClose": 277.35,
+      "OpenPrice": 291.2,
+      "%ChangePreOpen": 4.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ASPIRE",
+      "PrevClose": 24.05,
+      "OpenPrice": 25.25,
+      "%ChangePreOpen": 4.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HALEOSLABS",
+      "PrevClose": 2190.8,
+      "OpenPrice": 2300.0,
+      "%ChangePreOpen": 4.98,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HINDCON",
+      "PrevClose": 31.59,
+      "OpenPrice": 33.16,
+      "%ChangePreOpen": 4.97,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "EASTSILK",
+      "PrevClose": 105.28,
+      "OpenPrice": 110.5,
+      "%ChangePreOpen": 4.96,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TECILCHEM",
+      "PrevClose": 8.29,
+      "OpenPrice": 8.7,
+      "%ChangePreOpen": 4.95,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VIVIMEDLAB",
+      "PrevClose": 6.68,
+      "OpenPrice": 7.01,
+      "%ChangePreOpen": 4.94,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TIKONA",
+      "PrevClose": 38.55,
+      "OpenPrice": 40.45,
+      "%ChangePreOpen": 4.93,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ARABIAN",
+      "PrevClose": 122.0,
+      "OpenPrice": 128.0,
+      "%ChangePreOpen": 4.92,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "PREMIER",
+      "PrevClose": 2.67,
+      "OpenPrice": 2.8,
+      "%ChangePreOpen": 4.87,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "URAVIDEF",
+      "PrevClose": 96.3,
+      "OpenPrice": 100.99,
+      "%ChangePreOpen": 4.87,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AKG",
+      "PrevClose": 8.42,
+      "OpenPrice": 8.83,
+      "%ChangePreOpen": 4.87,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SAMBHAAV",
+      "PrevClose": 4.95,
+      "OpenPrice": 5.19,
+      "%ChangePreOpen": 4.85,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "IVZSILVER",
+      "PrevClose": 15.55,
+      "OpenPrice": 16.3,
+      "%ChangePreOpen": 4.82,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VPFL",
+      "PrevClose": 35.3,
+      "OpenPrice": 37.0,
+      "%ChangePreOpen": 4.82,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BI",
+      "PrevClose": 99.24,
+      "OpenPrice": 104.0,
+      "%ChangePreOpen": 4.8,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "A2ZINFRA",
+      "PrevClose": 15.27,
+      "OpenPrice": 16.0,
+      "%ChangePreOpen": 4.78,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MADHAVIPL",
+      "PrevClose": 8.37,
+      "OpenPrice": 8.77,
+      "%ChangePreOpen": 4.78,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BELDING",
+      "PrevClose": 741.65,
+      "OpenPrice": 777.0,
+      "%ChangePreOpen": 4.77,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MORARJEE",
+      "PrevClose": 6.3,
+      "OpenPrice": 6.6,
+      "%ChangePreOpen": 4.76,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VEDAVAAG",
+      "PrevClose": 19.93,
+      "OpenPrice": 20.87,
+      "%ChangePreOpen": 4.72,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HDIL",
+      "PrevClose": 1.7,
+      "OpenPrice": 1.78,
+      "%ChangePreOpen": 4.71,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "KEEPLEARN",
+      "PrevClose": 1.49,
+      "OpenPrice": 1.56,
+      "%ChangePreOpen": 4.7,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "FMNL",
+      "PrevClose": 7.18,
+      "OpenPrice": 7.51,
+      "%ChangePreOpen": 4.6,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MOSILVER",
+      "PrevClose": 148.86,
+      "OpenPrice": 155.71,
+      "%ChangePreOpen": 4.6,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ESILVER",
+      "PrevClose": 150.67,
+      "OpenPrice": 157.6,
+      "%ChangePreOpen": 4.6,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "NEUEON",
+      "PrevClose": 11.57,
+      "OpenPrice": 12.1,
+      "%ChangePreOpen": 4.58,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERCASE",
+      "PrevClose": 15.12,
+      "OpenPrice": 15.8,
+      "%ChangePreOpen": 4.5,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AKUMS",
+      "PrevClose": 850.9,
+      "OpenPrice": 889.1,
+      "%ChangePreOpen": 4.49,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "UFLEX",
+      "PrevClose": 564.25,
+      "OpenPrice": 589.6,
+      "%ChangePreOpen": 4.49,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "IL&FSTRANS",
+      "PrevClose": 1.78,
+      "OpenPrice": 1.86,
+      "%ChangePreOpen": 4.49,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SBISILVER",
+      "PrevClose": 147.18,
+      "OpenPrice": 153.78,
+      "%ChangePreOpen": 4.48,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERBEES",
+      "PrevClose": 143.04,
+      "OpenPrice": 149.42,
+      "%ChangePreOpen": 4.46,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SOMATEX",
+      "PrevClose": 77.8,
+      "OpenPrice": 81.25,
+      "%ChangePreOpen": 4.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERIETF",
+      "PrevClose": 149.37,
+      "OpenPrice": 155.98,
+      "%ChangePreOpen": 4.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "FAIRCHEMOR",
+      "PrevClose": 636.3,
+      "OpenPrice": 664.4,
+      "%ChangePreOpen": 4.42,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "KDL",
+      "PrevClose": 24.95,
+      "OpenPrice": 26.05,
+      "%ChangePreOpen": 4.41,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ICRA",
+      "PrevClose": 4501.8,
+      "OpenPrice": 4700.0,
+      "%ChangePreOpen": 4.4,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HDFCSILVER",
+      "PrevClose": 143.4,
+      "OpenPrice": 149.7,
+      "%ChangePreOpen": 4.39,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "CYBERMEDIA",
+      "PrevClose": 16.04,
+      "OpenPrice": 16.74,
+      "%ChangePreOpen": 4.36,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MTEDUCARE",
+      "PrevClose": 1.38,
+      "OpenPrice": 1.44,
+      "%ChangePreOpen": 4.35,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "LANDSMILL",
+      "PrevClose": 0.69,
+      "OpenPrice": 0.72,
+      "%ChangePreOpen": 4.35,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "DIGISPICE",
+      "PrevClose": 14.86,
+      "OpenPrice": 15.5,
+      "%ChangePreOpen": 4.31,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TATSILV",
+      "PrevClose": 14.62,
+      "OpenPrice": 15.25,
+      "%ChangePreOpen": 4.31,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AVONMORE",
+      "PrevClose": 10.97,
+      "OpenPrice": 11.44,
+      "%ChangePreOpen": 4.28,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVER1",
+      "PrevClose": 14.51,
+      "OpenPrice": 15.13,
+      "%ChangePreOpen": 4.27,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VIRINCHI",
+      "PrevClose": 12.44,
+      "OpenPrice": 12.97,
+      "%ChangePreOpen": 4.26,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RPPINFRA",
+      "PrevClose": 45.09,
+      "OpenPrice": 47.0,
+      "%ChangePreOpen": 4.24,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SIMBHALS",
+      "PrevClose": 6.42,
+      "OpenPrice": 6.69,
+      "%ChangePreOpen": 4.21,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MARSONS",
+      "PrevClose": 174.82,
+      "OpenPrice": 182.14,
+      "%ChangePreOpen": 4.19,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SITINET",
+      "PrevClose": 0.24,
+      "OpenPrice": 0.25,
+      "%ChangePreOpen": 4.17,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HEADSUP",
+      "PrevClose": 4.8,
+      "OpenPrice": 5.0,
+      "%ChangePreOpen": 4.17,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MONTEIL",
+      "PrevClose": 8.97,
+      "OpenPrice": 9.34,
+      "%ChangePreOpen": 4.12,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GANGESSECU",
+      "PrevClose": 113.33,
+      "OpenPrice": 117.99,
+      "%ChangePreOpen": 4.11,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MAXENGS",
+      "PrevClose": 343.85,
+      "OpenPrice": 357.95,
+      "%ChangePreOpen": 4.1,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SUMEDHA",
+      "PrevClose": 40.11,
+      "OpenPrice": 41.75,
+      "%ChangePreOpen": 4.09,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "KHANDSE",
+      "PrevClose": 15.76,
+      "OpenPrice": 16.4,
+      "%ChangePreOpen": 4.06,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ABH",
+      "PrevClose": 32.5,
+      "OpenPrice": 33.8,
+      "%ChangePreOpen": 4.0,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "INFLUX",
+      "PrevClose": 261.6,
+      "OpenPrice": 272.0,
+      "%ChangePreOpen": 3.98,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GROWWSLVR",
+      "PrevClose": 14.72,
+      "OpenPrice": 15.3,
+      "%ChangePreOpen": 3.94,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "JHS",
+      "PrevClose": 7.4,
+      "OpenPrice": 7.69,
+      "%ChangePreOpen": 3.92,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HUHTAMAKI",
+      "PrevClose": 226.15,
+      "OpenPrice": 235.0,
+      "%ChangePreOpen": 3.91,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVER",
+      "PrevClose": 149.71,
+      "OpenPrice": 155.49,
+      "%ChangePreOpen": 3.86,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ADROITINFO",
+      "PrevClose": 17.66,
+      "OpenPrice": 18.34,
+      "%ChangePreOpen": 3.85,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "DIAMINESQ",
+      "PrevClose": 210.94,
+      "OpenPrice": 219.0,
+      "%ChangePreOpen": 3.82,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "INDIANCARD",
+      "PrevClose": 185.97,
+      "OpenPrice": 193.0,
+      "%ChangePreOpen": 3.78,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "STARTECK",
+      "PrevClose": 244.8,
+      "OpenPrice": 253.99,
+      "%ChangePreOpen": 3.75,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERBETA",
+      "PrevClose": 144.65,
+      "OpenPrice": 150.04,
+      "%ChangePreOpen": 3.73,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RKSWAMY",
+      "PrevClose": 75.98,
+      "OpenPrice": 78.8,
+      "%ChangePreOpen": 3.71,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ORBTEXP",
+      "PrevClose": 263.26,
+      "OpenPrice": 272.99,
+      "%ChangePreOpen": 3.7,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERADD",
+      "PrevClose": 14.34,
+      "OpenPrice": 14.87,
+      "%ChangePreOpen": 3.7,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ISFT",
+      "PrevClose": 122.33,
+      "OpenPrice": 126.8,
+      "%ChangePreOpen": 3.65,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RAJPUTANA",
+      "PrevClose": 230.55,
+      "OpenPrice": 238.95,
+      "%ChangePreOpen": 3.64,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AARTECH",
+      "PrevClose": 42.27,
+      "OpenPrice": 43.8,
+      "%ChangePreOpen": 3.62,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "THOMASCOTT",
+      "PrevClose": 367.8,
+      "OpenPrice": 381.0,
+      "%ChangePreOpen": 3.59,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ODYCORP",
+      "PrevClose": 6.43,
+      "OpenPrice": 6.66,
+      "%ChangePreOpen": 3.58,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "LEXUS",
+      "PrevClose": 10.12,
+      "OpenPrice": 10.48,
+      "%ChangePreOpen": 3.56,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ELECTHERM",
+      "PrevClose": 643.4,
+      "OpenPrice": 666.05,
+      "%ChangePreOpen": 3.52,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "IVALUE",
+      "PrevClose": 239.65,
+      "OpenPrice": 248.0,
+      "%ChangePreOpen": 3.48,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SIKKO",
+      "PrevClose": 5.46,
+      "OpenPrice": 5.65,
+      "%ChangePreOpen": 3.48,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BRNL",
+      "PrevClose": 14.4,
+      "OpenPrice": 14.9,
+      "%ChangePreOpen": 3.47,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SBIGOLD",
+      "PrevClose": 105.92,
+      "OpenPrice": 109.6,
+      "%ChangePreOpen": 3.47,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SPAL",
+      "PrevClose": 964.7,
+      "OpenPrice": 998.0,
+      "%ChangePreOpen": 3.45,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERAG",
+      "PrevClose": 146.4,
+      "OpenPrice": 151.44,
+      "%ChangePreOpen": 3.44,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "NTCIND",
+      "PrevClose": 136.37,
+      "OpenPrice": 141.0,
+      "%ChangePreOpen": 3.4,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLD360",
+      "PrevClose": 121.7,
+      "OpenPrice": 125.8,
+      "%ChangePreOpen": 3.37,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ANIKINDS",
+      "PrevClose": 37.54,
+      "OpenPrice": 38.8,
+      "%ChangePreOpen": 3.36,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HGINFRA",
+      "PrevClose": 395.2,
+      "OpenPrice": 408.25,
+      "%ChangePreOpen": 3.3,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TVVISION",
+      "PrevClose": 1.83,
+      "OpenPrice": 1.89,
+      "%ChangePreOpen": 3.28,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "LASA",
+      "PrevClose": 3.97,
+      "OpenPrice": 4.1,
+      "%ChangePreOpen": 3.27,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "USK",
+      "PrevClose": 18.36,
+      "OpenPrice": 18.96,
+      "%ChangePreOpen": 3.27,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SAHLIBHFI",
+      "PrevClose": 86.19,
+      "OpenPrice": 89.0,
+      "%ChangePreOpen": 3.26,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "NRL",
+      "PrevClose": 178.01,
+      "OpenPrice": 183.8,
+      "%ChangePreOpen": 3.25,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SEL",
+      "PrevClose": 270.0,
+      "OpenPrice": 278.75,
+      "%ChangePreOpen": 3.24,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BNAGROCHEM",
+      "PrevClose": 11.41,
+      "OpenPrice": 11.78,
+      "%ChangePreOpen": 3.24,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERAXIS",
+      "PrevClose": 149.59,
+      "OpenPrice": 154.43,
+      "%ChangePreOpen": 3.24,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "PRUDMOULI",
+      "PrevClose": 12.59,
+      "OpenPrice": 12.99,
+      "%ChangePreOpen": 3.18,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RPPL",
+      "PrevClose": 23.99,
+      "OpenPrice": 24.75,
+      "%ChangePreOpen": 3.17,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "KAMANWALA",
+      "PrevClose": 17.34,
+      "OpenPrice": 17.89,
+      "%ChangePreOpen": 3.17,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLDIETF",
+      "PrevClose": 106.33,
+      "OpenPrice": 109.67,
+      "%ChangePreOpen": 3.14,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RRIL",
+      "PrevClose": 15.94,
+      "OpenPrice": 16.44,
+      "%ChangePreOpen": 3.14,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "FOODSIN",
+      "PrevClose": 49.5,
+      "OpenPrice": 51.05,
+      "%ChangePreOpen": 3.13,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GLOSTERLTD",
+      "PrevClose": 525.15,
+      "OpenPrice": 541.5,
+      "%ChangePreOpen": 3.11,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SACHEEROME",
+      "PrevClose": 479.1,
+      "OpenPrice": 493.95,
+      "%ChangePreOpen": 3.1,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BRAHMINFRA",
+      "PrevClose": 139.67,
+      "OpenPrice": 144.0,
+      "%ChangePreOpen": 3.1,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TRANSPEK",
+      "PrevClose": 1276.7,
+      "OpenPrice": 1316.0,
+      "%ChangePreOpen": 3.08,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "PEARLPOLY",
+      "PrevClose": 14.07,
+      "OpenPrice": 14.5,
+      "%ChangePreOpen": 3.06,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "FIBERWEB",
+      "PrevClose": 24.63,
+      "OpenPrice": 25.38,
+      "%ChangePreOpen": 3.05,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "LCCINFOTEC",
+      "PrevClose": 3.64,
+      "OpenPrice": 3.75,
+      "%ChangePreOpen": 3.02,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ALKALI",
+      "PrevClose": 74.89,
+      "OpenPrice": 77.15,
+      "%ChangePreOpen": 3.02,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SAATVIKGL",
+      "PrevClose": 415.45,
+      "OpenPrice": 428.0,
+      "%ChangePreOpen": 3.02,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VIVOBIOT",
+      "PrevClose": 14.99,
+      "OpenPrice": 15.44,
+      "%ChangePreOpen": 3.0,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ONELIFECAP",
+      "PrevClose": 61.77,
+      "OpenPrice": 63.62,
+      "%ChangePreOpen": 2.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "CIFL",
+      "PrevClose": 19.07,
+      "OpenPrice": 19.64,
+      "%ChangePreOpen": 2.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RITEZONE",
+      "PrevClose": 23.4,
+      "OpenPrice": 24.1,
+      "%ChangePreOpen": 2.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HDFCGOLD",
+      "PrevClose": 106.13,
+      "OpenPrice": 109.3,
+      "%ChangePreOpen": 2.99,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "INTENTECH",
+      "PrevClose": 50.01,
+      "OpenPrice": 51.5,
+      "%ChangePreOpen": 2.98,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ABHAPOWER",
+      "PrevClose": 30.3,
+      "OpenPrice": 31.2,
+      "%ChangePreOpen": 2.97,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GALAXYSURF",
+      "PrevClose": 2234.0,
+      "OpenPrice": 2300.0,
+      "%ChangePreOpen": 2.95,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TOLINS",
+      "PrevClose": 83.45,
+      "OpenPrice": 85.9,
+      "%ChangePreOpen": 2.94,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GLFL",
+      "PrevClose": 5.13,
+      "OpenPrice": 5.28,
+      "%ChangePreOpen": 2.92,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLDCASE",
+      "PrevClose": 19.49,
+      "OpenPrice": 20.06,
+      "%ChangePreOpen": 2.92,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GAYAHWS",
+      "PrevClose": 1.71,
+      "OpenPrice": 1.76,
+      "%ChangePreOpen": 2.92,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "STEL",
+      "PrevClose": 677.3,
+      "OpenPrice": 697.0,
+      "%ChangePreOpen": 2.91,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RVTH",
+      "PrevClose": 641.1,
+      "OpenPrice": 659.75,
+      "%ChangePreOpen": 2.91,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HAMPTON",
+      "PrevClose": 6.97,
+      "OpenPrice": 7.17,
+      "%ChangePreOpen": 2.87,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SURANAT&P",
+      "PrevClose": 14.08,
+      "OpenPrice": 14.48,
+      "%ChangePreOpen": 2.84,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLDBEES",
+      "PrevClose": 102.56,
+      "OpenPrice": 105.45,
+      "%ChangePreOpen": 2.82,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "NILAINFRA",
+      "PrevClose": 6.76,
+      "OpenPrice": 6.95,
+      "%ChangePreOpen": 2.81,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TAKE",
+      "PrevClose": 14.1,
+      "OpenPrice": 14.49,
+      "%ChangePreOpen": 2.77,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RAJMET",
+      "PrevClose": 2.89,
+      "OpenPrice": 2.97,
+      "%ChangePreOpen": 2.77,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SUDEEPPHRM",
+      "PrevClose": 1479.0,
+      "OpenPrice": 1520.0,
+      "%ChangePreOpen": 2.77,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLD1",
+      "PrevClose": 103.52,
+      "OpenPrice": 106.39,
+      "%ChangePreOpen": 2.77,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "CALSOFT",
+      "PrevClose": 23.51,
+      "OpenPrice": 24.15,
+      "%ChangePreOpen": 2.72,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TECHNOCRAF",
+      "PrevClose": 556.35,
+      "OpenPrice": 571.5,
+      "%ChangePreOpen": 2.72,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GROWWGOLD",
+      "PrevClose": 12.14,
+      "OpenPrice": 12.47,
+      "%ChangePreOpen": 2.72,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ZFSTEERING",
+      "PrevClose": 740.25,
+      "OpenPrice": 760.3,
+      "%ChangePreOpen": 2.71,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "NIPPOBATRY",
+      "PrevClose": 295.0,
+      "OpenPrice": 302.9,
+      "%ChangePreOpen": 2.68,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TRIVENIPT",
+      "PrevClose": 529.8,
+      "OpenPrice": 544.0,
+      "%ChangePreOpen": 2.68,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VINEETLAB",
+      "PrevClose": 36.77,
+      "OpenPrice": 37.75,
+      "%ChangePreOpen": 2.67,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SICALLOG",
+      "PrevClose": 73.04,
+      "OpenPrice": 74.99,
+      "%ChangePreOpen": 2.67,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BIGBLOC",
+      "PrevClose": 32.05,
+      "OpenPrice": 32.9,
+      "%ChangePreOpen": 2.65,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RACLGEAR",
+      "PrevClose": 1773.2,
+      "OpenPrice": 1820.0,
+      "%ChangePreOpen": 2.64,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "TATAGOLD",
+      "PrevClose": 12.1,
+      "OpenPrice": 12.42,
+      "%ChangePreOpen": 2.64,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SUKHJITS",
+      "PrevClose": 188.55,
+      "OpenPrice": 193.5,
+      "%ChangePreOpen": 2.63,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AARTISURF",
+      "PrevClose": 514.35,
+      "OpenPrice": 527.9,
+      "%ChangePreOpen": 2.63,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RMDRIP",
+      "PrevClose": 19.49,
+      "OpenPrice": 20.0,
+      "%ChangePreOpen": 2.62,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "CCHHL",
+      "PrevClose": 11.5,
+      "OpenPrice": 11.8,
+      "%ChangePreOpen": 2.61,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SILVERBND",
+      "PrevClose": 151.97,
+      "OpenPrice": 155.9,
+      "%ChangePreOpen": 2.59,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MKEXIM",
+      "PrevClose": 52.42,
+      "OpenPrice": 53.77,
+      "%ChangePreOpen": 2.58,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AONEGOLD",
+      "PrevClose": 11.63,
+      "OpenPrice": 11.93,
+      "%ChangePreOpen": 2.58,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "PANSARI",
+      "PrevClose": 270.1,
+      "OpenPrice": 277.0,
+      "%ChangePreOpen": 2.55,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SNOWMAN",
+      "PrevClose": 35.82,
+      "OpenPrice": 36.73,
+      "%ChangePreOpen": 2.54,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "WOCKPHARMA",
+      "PrevClose": 2403.3,
+      "OpenPrice": 2464.0,
+      "%ChangePreOpen": 2.53,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "BONLON-RE",
+      "PrevClose": 0.79,
+      "OpenPrice": 0.81,
+      "%ChangePreOpen": 2.53,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLDAXIS",
+      "PrevClose": 103.52,
+      "OpenPrice": 106.14,
+      "%ChangePreOpen": 2.53,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLDETF",
+      "PrevClose": 121.15,
+      "OpenPrice": 124.2,
+      "%ChangePreOpen": 2.52,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RILINFRA",
+      "PrevClose": 35.8,
+      "OpenPrice": 36.7,
+      "%ChangePreOpen": 2.51,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "DPSCLTD",
+      "PrevClose": 8.0,
+      "OpenPrice": 8.2,
+      "%ChangePreOpen": 2.5,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "RAMASTEEL",
+      "PrevClose": 4.06,
+      "OpenPrice": 4.16,
+      "%ChangePreOpen": 2.46,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "QGOLDHALF",
+      "PrevClose": 102.7,
+      "OpenPrice": 105.23,
+      "%ChangePreOpen": 2.46,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SHALPAINTS",
+      "PrevClose": 119.15,
+      "OpenPrice": 122.07,
+      "%ChangePreOpen": 2.45,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MUTHOOTCAP",
+      "PrevClose": 193.26,
+      "OpenPrice": 197.99,
+      "%ChangePreOpen": 2.45,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOLDBETA",
+      "PrevClose": 104.5,
+      "OpenPrice": 107.05,
+      "%ChangePreOpen": 2.44,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "VINYAS",
+      "PrevClose": 1501.5,
+      "OpenPrice": 1538.0,
+      "%ChangePreOpen": 2.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "HECPROJECT",
+      "PrevClose": 102.51,
+      "OpenPrice": 105.0,
+      "%ChangePreOpen": 2.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "DTIL",
+      "PrevClose": 160.01,
+      "OpenPrice": 163.9,
+      "%ChangePreOpen": 2.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "ACL",
+      "PrevClose": 37.09,
+      "OpenPrice": 37.99,
+      "%ChangePreOpen": 2.43,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "GOKUL",
+      "PrevClose": 34.73,
+      "OpenPrice": 35.57,
+      "%ChangePreOpen": 2.42,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "MEDICO",
+      "PrevClose": 17.35,
+      "OpenPrice": 17.77,
+      "%ChangePreOpen": 2.42,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "KOHINOOR",
+      "PrevClose": 27.83,
+      "OpenPrice": 28.5,
+      "%ChangePreOpen": 2.41,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "OSWALSEEDS",
+      "PrevClose": 10.79,
+      "OpenPrice": 11.05,
+      "%ChangePreOpen": 2.41,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "SIKA",
+      "PrevClose": 906.15,
+      "OpenPrice": 928.0,
+      "%ChangePreOpen": 2.41,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "AMJLAND",
+      "PrevClose": 33.88,
+      "OpenPrice": 34.69,
+      "%ChangePreOpen": 2.39,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    }
+  ]
 }
