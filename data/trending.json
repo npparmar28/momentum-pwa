@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T10:53:21.019745",
-  "generated_at_ist": "2026-12-24T16:25:28.849905",
+  "generated_at_utc": "2026-12-25T11:01:23.108372",
+  "generated_at_ist": "2026-12-25T16:33:32.495250",
   "google_trends": [],
   "results": [
     {
@@ -214,9 +214,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "ANTGRAPHIC",
-      "PrevClose": 0.6,
-      "OpenPrice": 0.63,
+      "Symbol": "CUBEXTUB",
+      "PrevClose": 213.99,
+      "OpenPrice": 224.68,
       "%ChangePreOpen": 5.0,
       "Matched": false,
       "LTP": null,
@@ -234,9 +234,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "CUBEXTUB",
-      "PrevClose": 213.99,
-      "OpenPrice": 224.68,
+      "Symbol": "ANTGRAPHIC",
+      "PrevClose": 0.6,
+      "OpenPrice": 0.63,
       "%ChangePreOpen": 5.0,
       "Matched": false,
       "LTP": null,
@@ -314,9 +314,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "DHARIWAL",
-      "PrevClose": 18.8,
-      "OpenPrice": 19.7,
+      "Symbol": "GENCON",
+      "PrevClose": 20.66,
+      "OpenPrice": 21.65,
       "%ChangePreOpen": 4.79,
       "Matched": false,
       "LTP": null,
@@ -324,9 +324,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "GENCON",
-      "PrevClose": 20.66,
-      "OpenPrice": 21.65,
+      "Symbol": "DHARIWAL",
+      "PrevClose": 18.8,
+      "OpenPrice": 19.7,
       "%ChangePreOpen": 4.79,
       "Matched": false,
       "LTP": null,
@@ -394,9 +394,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "DJML",
-      "PrevClose": 72.17,
-      "OpenPrice": 75.4,
+      "Symbol": "KEEPLEARN",
+      "PrevClose": 1.34,
+      "OpenPrice": 1.4,
       "%ChangePreOpen": 4.48,
       "Matched": false,
       "LTP": null,
@@ -404,9 +404,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "KEEPLEARN",
-      "PrevClose": 1.34,
-      "OpenPrice": 1.4,
+      "Symbol": "DJML",
+      "PrevClose": 72.17,
+      "OpenPrice": 75.4,
       "%ChangePreOpen": 4.48,
       "Matched": false,
       "LTP": null,
@@ -694,9 +694,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "ARSHIYA",
-      "PrevClose": 0.89,
-      "OpenPrice": 0.92,
+      "Symbol": "NILASPACES",
+      "PrevClose": 7.72,
+      "OpenPrice": 7.98,
       "%ChangePreOpen": 3.37,
       "Matched": false,
       "LTP": null,
@@ -704,9 +704,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "NILASPACES",
-      "PrevClose": 7.72,
-      "OpenPrice": 7.98,
+      "Symbol": "ARSHIYA",
+      "PrevClose": 0.89,
+      "OpenPrice": 0.92,
       "%ChangePreOpen": 3.37,
       "Matched": false,
       "LTP": null,
@@ -764,9 +764,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "MAANALU",
-      "PrevClose": 85.81,
-      "OpenPrice": 88.5,
+      "Symbol": "SHUKRAMED",
+      "PrevClose": 107.63,
+      "OpenPrice": 111.0,
       "%ChangePreOpen": 3.13,
       "Matched": false,
       "LTP": null,
@@ -774,9 +774,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "SHUKRAMED",
-      "PrevClose": 107.63,
-      "OpenPrice": 111.0,
+      "Symbol": "MAANALU",
+      "PrevClose": 85.81,
+      "OpenPrice": 88.5,
       "%ChangePreOpen": 3.13,
       "Matched": false,
       "LTP": null,
@@ -834,9 +834,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "GKB",
-      "PrevClose": 52.0,
-      "OpenPrice": 53.56,
+      "Symbol": "PRIZOR",
+      "PrevClose": 1495.1,
+      "OpenPrice": 1540.0,
       "%ChangePreOpen": 3.0,
       "Matched": false,
       "LTP": null,
@@ -844,9 +844,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "PRIZOR",
-      "PrevClose": 1495.1,
-      "OpenPrice": 1540.0,
+      "Symbol": "GKB",
+      "PrevClose": 52.0,
+      "OpenPrice": 53.56,
       "%ChangePreOpen": 3.0,
       "Matched": false,
       "LTP": null,
@@ -874,9 +874,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "RAJTV",
-      "PrevClose": 7.76,
-      "OpenPrice": 7.99,
+      "Symbol": "TOTAL",
+      "PrevClose": 82.56,
+      "OpenPrice": 85.0,
       "%ChangePreOpen": 2.96,
       "Matched": false,
       "LTP": null,
@@ -884,9 +884,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "TOTAL",
-      "PrevClose": 82.56,
-      "OpenPrice": 85.0,
+      "Symbol": "RAJTV",
+      "PrevClose": 7.76,
+      "OpenPrice": 7.99,
       "%ChangePreOpen": 2.96,
       "Matched": false,
       "LTP": null,
@@ -994,9 +994,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "DRCSYSTEMS",
-      "PrevClose": 10.17,
-      "OpenPrice": 10.44,
+      "Symbol": "SIL",
+      "PrevClose": 14.35,
+      "OpenPrice": 14.73,
       "%ChangePreOpen": 2.65,
       "Matched": false,
       "LTP": null,
@@ -1004,9 +1004,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "SIL",
-      "PrevClose": 14.35,
-      "OpenPrice": 14.73,
+      "Symbol": "DRCSYSTEMS",
+      "PrevClose": 10.17,
+      "OpenPrice": 10.44,
       "%ChangePreOpen": 2.65,
       "Matched": false,
       "LTP": null,
@@ -1094,9 +1094,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "MOHITIND",
-      "PrevClose": 17.54,
-      "OpenPrice": 17.99,
+      "Symbol": "AEROFLEX",
+      "PrevClose": 502.1,
+      "OpenPrice": 515.0,
       "%ChangePreOpen": 2.57,
       "Matched": false,
       "LTP": null,
@@ -1104,9 +1104,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "AEROFLEX",
-      "PrevClose": 502.1,
-      "OpenPrice": 515.0,
+      "Symbol": "MOHITIND",
+      "PrevClose": 17.54,
+      "OpenPrice": 17.99,
       "%ChangePreOpen": 2.57,
       "Matched": false,
       "LTP": null,
@@ -1224,9 +1224,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "TVTODAY",
-      "PrevClose": 94.75,
-      "OpenPrice": 97.0,
+      "Symbol": "VERTOZ",
+      "PrevClose": 32.13,
+      "OpenPrice": 32.89,
       "%ChangePreOpen": 2.37,
       "Matched": false,
       "LTP": null,
@@ -1234,9 +1234,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "VERTOZ",
-      "PrevClose": 32.13,
-      "OpenPrice": 32.89,
+      "Symbol": "TVTODAY",
+      "PrevClose": 94.75,
+      "OpenPrice": 97.0,
       "%ChangePreOpen": 2.37,
       "Matched": false,
       "LTP": null,
@@ -1404,9 +1404,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "NIBL",
-      "PrevClose": 29.63,
-      "OpenPrice": 30.25,
+      "Symbol": "ZODIAC",
+      "PrevClose": 180.24,
+      "OpenPrice": 184.0,
       "%ChangePreOpen": 2.09,
       "Matched": false,
       "LTP": null,
@@ -1414,9 +1414,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "ZODIAC",
-      "PrevClose": 180.24,
-      "OpenPrice": 184.0,
+      "Symbol": "NIBL",
+      "PrevClose": 29.63,
+      "OpenPrice": 30.25,
       "%ChangePreOpen": 2.09,
       "Matched": false,
       "LTP": null,
@@ -1454,26 +1454,6 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "RSSOFTWARE",
-      "PrevClose": 30.36,
-      "OpenPrice": 30.97,
-      "%ChangePreOpen": 2.01,
-      "Matched": false,
-      "LTP": null,
-      "Volume": null,
-      "%FromOpen": null
-    },
-    {
-      "Symbol": "AAKASH",
-      "PrevClose": 6.96,
-      "OpenPrice": 7.1,
-      "%ChangePreOpen": 2.01,
-      "Matched": false,
-      "LTP": null,
-      "Volume": null,
-      "%FromOpen": null
-    },
-    {
       "Symbol": "RRIL",
       "PrevClose": 14.95,
       "OpenPrice": 15.25,
@@ -1484,9 +1464,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "MAHASTEEL",
-      "PrevClose": 1161.2,
-      "OpenPrice": 1184.5,
+      "Symbol": "RSSOFTWARE",
+      "PrevClose": 30.36,
+      "OpenPrice": 30.97,
       "%ChangePreOpen": 2.01,
       "Matched": false,
       "LTP": null,
@@ -1504,19 +1484,29 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "ANSALAPI",
-      "PrevClose": 4.01,
-      "OpenPrice": 4.09,
-      "%ChangePreOpen": 2.0,
+      "Symbol": "AAKASH",
+      "PrevClose": 6.96,
+      "OpenPrice": 7.1,
+      "%ChangePreOpen": 2.01,
       "Matched": false,
       "LTP": null,
       "Volume": null,
       "%FromOpen": null
     },
     {
-      "Symbol": "SPELS",
-      "PrevClose": 70.05,
-      "OpenPrice": 71.45,
+      "Symbol": "MAHASTEEL",
+      "PrevClose": 1161.2,
+      "OpenPrice": 1184.5,
+      "%ChangePreOpen": 2.01,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "DSKULKARNI",
+      "PrevClose": 73.07,
+      "OpenPrice": 74.53,
       "%ChangePreOpen": 2.0,
       "Matched": false,
       "LTP": null,
@@ -1534,6 +1524,16 @@
       "%FromOpen": null
     },
     {
+      "Symbol": "SPELS",
+      "PrevClose": 70.05,
+      "OpenPrice": 71.45,
+      "%ChangePreOpen": 2.0,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
       "Symbol": "NRAIL",
       "PrevClose": 695.8,
       "OpenPrice": 709.75,
@@ -1544,9 +1544,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "DSKULKARNI",
-      "PrevClose": 73.07,
-      "OpenPrice": 74.53,
+      "Symbol": "ANSALAPI",
+      "PrevClose": 4.01,
+      "OpenPrice": 4.09,
       "%ChangePreOpen": 2.0,
       "Matched": false,
       "LTP": null,
@@ -1584,16 +1584,6 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "IRIS",
-      "PrevClose": 199.1,
-      "OpenPrice": 203.0,
-      "%ChangePreOpen": 1.96,
-      "Matched": false,
-      "LTP": null,
-      "Volume": null,
-      "%FromOpen": null
-    },
-    {
       "Symbol": "SHRADDHA",
       "PrevClose": 146.72,
       "OpenPrice": 149.6,
@@ -1607,6 +1597,16 @@
       "Symbol": "GEMAROMA",
       "PrevClose": 118.67,
       "OpenPrice": 121.0,
+      "%ChangePreOpen": 1.96,
+      "Matched": false,
+      "LTP": null,
+      "Volume": null,
+      "%FromOpen": null
+    },
+    {
+      "Symbol": "IRIS",
+      "PrevClose": 199.1,
+      "OpenPrice": 203.0,
       "%ChangePreOpen": 1.96,
       "Matched": false,
       "LTP": null,
@@ -1704,9 +1704,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "KAMDHENU",
-      "PrevClose": 36.34,
-      "OpenPrice": 37.0,
+      "Symbol": "GVPTECH",
+      "PrevClose": 5.48,
+      "OpenPrice": 5.58,
       "%ChangePreOpen": 1.82,
       "Matched": false,
       "LTP": null,
@@ -1714,9 +1714,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "GVPTECH",
-      "PrevClose": 5.48,
-      "OpenPrice": 5.58,
+      "Symbol": "KAMDHENU",
+      "PrevClose": 36.34,
+      "OpenPrice": 37.0,
       "%ChangePreOpen": 1.82,
       "Matched": false,
       "LTP": null,
@@ -1794,9 +1794,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "RUSTOMJEE",
-      "PrevClose": 422.2,
-      "OpenPrice": 429.5,
+      "Symbol": "LIBAS",
+      "PrevClose": 9.24,
+      "OpenPrice": 9.4,
       "%ChangePreOpen": 1.73,
       "Matched": false,
       "LTP": null,
@@ -1804,9 +1804,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "LIBAS",
-      "PrevClose": 9.24,
-      "OpenPrice": 9.4,
+      "Symbol": "RUSTOMJEE",
+      "PrevClose": 422.2,
+      "OpenPrice": 429.5,
       "%ChangePreOpen": 1.73,
       "Matched": false,
       "LTP": null,
@@ -1954,9 +1954,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "PRAXIS",
-      "PrevClose": 3.9,
-      "OpenPrice": 3.96,
+      "Symbol": "UEL",
+      "PrevClose": 135.91,
+      "OpenPrice": 138.0,
       "%ChangePreOpen": 1.54,
       "Matched": false,
       "LTP": null,
@@ -1964,9 +1964,9 @@
       "%FromOpen": null
     },
     {
-      "Symbol": "UEL",
-      "PrevClose": 135.91,
-      "OpenPrice": 138.0,
+      "Symbol": "PRAXIS",
+      "PrevClose": 3.9,
+      "OpenPrice": 3.96,
       "%ChangePreOpen": 1.54,
       "Matched": false,
       "LTP": null,
